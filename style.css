@@ -1,0 +1,9 @@
+body {
+  min-height: 100vh;
+  background-color: lightgreen;
+}
+
+.black-section {
+  min-height: 180px;
+  background-color: black;
+}
